@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "extra": "ignore",
+  "fields": {
+    "username": {
+      "type": "string",
+      "constraints": { "min": 3, "max": 20, "pattern": "^[a-zA-Z0-9_]+$" }
+    },
+    "email": { "type": "string", "constraints": { "format": "email" } },
+    "age": {
+      "type": "integer",
+      "constraints": { "ge": 0, "le": 150, "coerce": true },
+      "optional": true
+    },
+    "role": {
+      "type": "enum",
+      "values": ["admin", "member", "guest"],
+      "default": "guest"
+    }
+  }
+}
