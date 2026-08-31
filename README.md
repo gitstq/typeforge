@@ -163,7 +163,7 @@ typeforge env -s config_spec.json -e .env
 
 ```bash
 # 零依赖跑测试（标准库 unittest）
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -t . -v
 
 # 逐个运行示例
 python examples/01_basic.py
@@ -498,7 +498,7 @@ jobs:
    - `test: 测试相关`
    - `refactor: 代码重构（不改变外部行为）`
    - `chore: 工程化/杂项`
-3. **为新行为补充 `tests/` 用例**，确保 `python -m unittest discover -s tests` 全绿
+3. **为新行为补充 `tests/` 用例**，确保 `python -m unittest discover -s tests -t .` 全绿
 4. 发起 PR，并在描述中说明动机、用法与兼容性影响
 
 ### 🐞 Issue 反馈规则

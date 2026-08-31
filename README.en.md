@@ -160,7 +160,7 @@ typeforge env -s config_spec.json -e .env
 
 ```bash
 # Dependency-free test suite (stdlib unittest)
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -t . -v
 
 # Run any example
 python examples/01_basic.py
@@ -495,7 +495,7 @@ Issues, PRs and ideas are very welcome. Please read the full [**CONTRIBUTING.md*
    - `test: tests only`
    - `refactor: internal change with no behaviour change`
    - `chore: tooling and maintenance`
-3. **Add `tests/` coverage** for new behaviour; keep `python -m unittest discover -s tests` green
+3. **Add `tests/` coverage** for new behaviour; keep `python -m unittest discover -s tests -t .` green
 4. Open a PR explaining motivation, usage and compatibility impact
 
 ### 🐞 Filing issues

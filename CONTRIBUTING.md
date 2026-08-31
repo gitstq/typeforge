@@ -12,7 +12,7 @@ git clone https://github.com/gitstq/typeforge.git
 cd typeforge
 python3 -m venv .venv && source .venv/bin/activate   # optional / 可选
 pip install -e .                                      # editable install / 可编辑安装
-python -m unittest discover -s tests                  # run tests / 运行测试
+python -m unittest discover -s tests -t .                  # run tests / 运行测试
 ```
 
 - Python 3.8+；**不要**在 `src/typeforge` 内引入任何第三方运行时依赖。

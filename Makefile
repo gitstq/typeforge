@@ -12,7 +12,7 @@ dev: ## Install in editable mode
 	$(PYTHON) -m pip install -e .
 
 test: ## Run the full standard-library unittest suite
-	$(PYTHON) -m unittest discover -s tests -v
+	$(PYTHON) -m unittest discover -s tests -t . -v
 
 demo: ## Run every bundled example
 	$(PYTHON) examples/01_basic.py

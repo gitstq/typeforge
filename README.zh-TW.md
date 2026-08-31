@@ -160,7 +160,7 @@ typeforge env -s config_spec.json -e .env
 
 ```bash
 # 零相依執行測試（標準函式庫 unittest）
-python -m unittest discover -s tests -v
+python -m unittest discover -s tests -t . -v
 
 # 逐個執行範例
 python examples/01_basic.py
@@ -495,7 +495,7 @@ jobs:
    - `test: 測試相關`
    - `refactor: 程式重構（不改變外部行為）`
    - `chore: 工程化／雜項`
-3. **為新行為補上 `tests/` 測試案例**，確保 `python -m unittest discover -s tests` 全綠
+3. **為新行為補上 `tests/` 測試案例**，確保 `python -m unittest discover -s tests -t .` 全綠
 4. 發起 PR，並在描述中說明動機、用法與相容性影響
 
 ### 🐞 Issue 回報原則
