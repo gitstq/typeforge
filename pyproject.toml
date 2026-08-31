@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typeforge"
+version = "1.0.0"
+description = "A zero-dependency, code-first runtime data validation library for Python — fluent schemas, coercion, structured errors, env loading and JSON Schema export."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "TypeForge Contributors" }]
+keywords = [
+    "validation",
+    "schema",
+    "type-safety",
+    "runtime-validation",
+    "parsing",
+    "env",
+    "zero-dependency",
+    "zod",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = []
+
+[project.scripts]
+typeforge = "typeforge.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gitstq/typeforge"
+Repository = "https://github.com/gitstq/typeforge"
+Issues = "https://github.com/gitstq/typeforge/issues"
+Changelog = "https://github.com/gitstq/typeforge/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+typeforge = ["py.typed"]

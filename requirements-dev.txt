@@ -1,0 +1,8 @@
+# No third-party tooling is required.
+# The test-suite is written with the standard-library `unittest` package:
+#
+#     python -m unittest discover -s tests -v
+#
+# Optional extras (NOT required, use only if you prefer them):
+# pytest>=8.0
+# build>=1.2
